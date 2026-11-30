@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Win-Logic-Blue-Roses/uman-registre-mcp",
+  "title": "Registre U-MAN Art",
+  "description": "U-MAN Art registry of human-made artworks: index your works from your AI assistant (OAuth).",
+  "repository": {
+    "url": "https://github.com/Win-Logic-Blue-Roses/uman-registre-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://u-man.art/registre/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.u-man.art/mcp"
+    }
+  ]
+}
